@@ -1,0 +1,2 @@
+# Customer-Segmentation-Campaign-Analytics--Python-Power-BI
+Analyzed and segmented 2,200+ customer records in Python (VS Code) to engineer spending features and segment buyers into High, Medium, Low-Value tiers. Developed an interactive PowerBI dashboard with KPI cards and dynamic slicers to analyze segment-wise campaign response, revealing that High-Value customers drive the majority of repeat conversions.
